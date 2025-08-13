@@ -1,0 +1,17 @@
+services:
+  db-crud:
+    image: postgres:17-alpine
+    restart: always
+    ports: 
+      - "5433:5432"
+    environment:
+      - POSTGRES_DB=crud_contatos
+      - POSTGRES_USER=postgres
+      - POSTGRES_PASSWORD=toor
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+volumes:
+  postgres_data:
+
+    

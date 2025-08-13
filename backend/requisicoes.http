@@ -1,0 +1,30 @@
+### BUSCAR contatos
+
+GET http://localhost:3333/contacts
+
+### pegar contato por ID
+
+GET http://localhost:3333/contacts/3
+
+###
+
+### CRIAR contato
+POST http://localhost:3333/contacts
+Content-Type: application/json
+
+{
+  "name": "Adriel Junior",
+  "email": "adriel2@gmail.com",
+  "phone": "1234567893"
+}
+
+### ATUALIZAR contato por ID
+PUT http://localhost:3333/contacts/3
+Content-Type: application/json
+
+{
+  "name": "Adriel Teles 2"
+}
+
+### DELETAR contato por ID
+DELETE http://localhost:3333/contacts/4
